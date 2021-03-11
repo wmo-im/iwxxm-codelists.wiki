@@ -1,5 +1,3 @@
-# Github Repository
-
 The published content for IWXXM code lists is maintained within this repository.
 
 * In proposing a code list change, split up a big problem into smaller pieces to make them more manageable and create an issue for each required change using the template for new issues.
