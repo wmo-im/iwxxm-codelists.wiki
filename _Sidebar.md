@@ -1,1 +1,1 @@
-* [Home](https://github.com/wmo-im/IWXXMCodeList/wiki)
+* [Home](https://github.com/wmo-im/IWXXMCodeLists/wiki)
